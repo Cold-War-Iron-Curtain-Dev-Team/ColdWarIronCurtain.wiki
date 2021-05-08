@@ -1,0 +1,3 @@
+## Cheats
+* Ideology names
+   * conservative
