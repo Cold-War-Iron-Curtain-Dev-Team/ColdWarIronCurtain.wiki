@@ -7,5 +7,7 @@
 1. Open Fork, and set a name, email and default folder for git. These don’t matter for CWIC Dev version, only if you later use Fork for your own git projects
 
 1. Go to “File”, “Clone...” (or press Ctrl-N).
-1. 1. * * Repository URL: “https://github.com/swf541/ColdWarIronCurtain/”
+
+* * Repository URL: “https://github.com/swf541/ColdWarIronCurtain/”
+
 
