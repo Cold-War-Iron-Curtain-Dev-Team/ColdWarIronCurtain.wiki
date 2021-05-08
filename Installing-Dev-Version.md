@@ -1,4 +1,4 @@
-### Setting up the Development Version
+## Setting up the Development Version
 
 1. Open the HoI4 mod folder at “Documents\Paradox Interactive\Hearts of Iron IV\mod”, creating the “mod” folder if it doesn’t exist.
 
