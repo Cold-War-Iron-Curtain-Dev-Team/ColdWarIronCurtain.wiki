@@ -1,0 +1,8 @@
+1. Open the HoI4 mod folder at “Documents\Paradox Interactive\Hearts of Iron IV\mod”, creating the “mod” folder if it doesn’t exist.
+1. Download the Dev version “Cold_War_Iron_Curtain.mod” file from the following link and place it in the “Documents\Paradox Interactive\Hearts of Iron IV\mod” folder. https://drive.google.com/file/d/16ZHeTmkWM6pFnjuvkHPnM2Q6H3iJFPG1/view?usp=sharing
+
+Download and install Fork from https://git-fork.com/ (this is free, only bugs you occasionally, and is much better than GitHub)
+
+Open Fork, and set a name, email and default folder for git. These don’t matter for CWIC Dev version, only if you later use Fork for your own git projects
+
+Go to “File”, “Clone...” (or press Ctrl-N).
