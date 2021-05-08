@@ -46,3 +46,6 @@ This will disable the Main Menu video and might fix some very rare cases of this
 If you do did, then you will have to repeat this step every time you update the mod from got, since that will always replace this file with the git version
 **This is the same as the _optimization submod_.**
    1. If none of the above work, then I’m afraid you will need a better computer...
+
+1. If you load the mod up to the Main Menu and crash during “loading wire frames”, try lowering the Graphics Settings or doing steps 2.e and 2.f.
+
