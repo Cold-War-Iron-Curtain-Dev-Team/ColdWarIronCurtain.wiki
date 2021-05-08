@@ -5,6 +5,11 @@
 1. Reduce `UI scaling` to 0.9
 1. If interface elements are still obstructed/covered, further reduce the `UI scaling`.
 
+### I heard an update released, but why is my steam copy of the mod not updating?
+1. Unsubscribe and resubscribe to the mod
+1. If this did not work, clear game cache and delete the `mod` folder in `\Documents\Paradox Interactive\Hearts of Iron IV\mod`
+1. Repeat step 1
+
 ## Gameplay FAQ
 ### When does my focus tree switch over?
 Different countries switch focus trees at different times. Some switch by election, some switch by decade, and the Soviet's switch when a new General Secretary takes power.
