@@ -47,5 +47,5 @@ If you do did, then you will have to repeat this step every time you update the 
 **This is the same as the _optimization submod_.**
    1. If none of the above work, then I’m afraid you will need a better computer...
 
-1. If you load the mod up to the Main Menu and crash during “loading wire frames”, try lowering the Graphics Settings or doing steps 2.e and 2.f.
+1. If you load the mod up to the Main Menu and crash during “loading wire frames”, try lowering the Graphics Settings or doing steps 2.v and 2.vi.
 
