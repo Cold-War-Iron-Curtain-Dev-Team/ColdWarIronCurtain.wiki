@@ -1,3 +1,7 @@
+## Gameplay FAQ
+### When does my focus tree switch over?
+
+
 ## Cheats
 ### Ideology names
    * Conservative - `conservative`
