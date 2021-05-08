@@ -1,5 +1,5 @@
 ## Cheats
-* Ideology names
+### Ideology names
    * Conservative - `conservative`
    * Liberal Conservative - `Liberal_Conservatism`
    * Christian Democratic - `Christian_Democratic`
