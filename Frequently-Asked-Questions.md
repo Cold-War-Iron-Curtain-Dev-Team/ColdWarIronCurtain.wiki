@@ -40,6 +40,29 @@ Some focus trees require the completion of event chains that only appear at cert
 ### How do I use the Weapons of Mass Destruction (WMD) system?
 ![](https://cdn.discordapp.com/attachments/790043246507720704/810641873521606676/unknown.png)
 
+### What are the effects of different chemical weapons?
+* Mustard gas
+   * -0.05 to local reorganization, +1% attrition, and -10% to local division defense.
+* White Phosphorus
+   * +25% to Ground Attack targeting, +2.5% attrition, and -5% to local division defense.
+* Napalm
+   * -1 infrastructure, -0.05 to local reorganization,  +25% attrition, and -20% to local division defense.
+* Defoliant/Agent Orange
+   * +15% to local Division Speed, +20% local division attack, +5% attrition.
+* Sarin
+   * -40% to division speed, +4% to attrition, and -30% to local division defense.
+* VX
+   * -50% to division speed, +50% attrition, -40% to local supplies, and -35% to local daily organization gain.
+* VM
+   *  -55% to local Division Speed, -50% daily org gain, +55% attrition, -55% local supplies.
+* EA-3990
+   * -70% to local Division Speed, -70% daily org gain, +70% attrition, -70% local supplies.
+* GV
+   * -82.5% to local Division Speed, -82.5% daily org gain, +82.5% attrition, -82.5% local supplies.
+* A-234
+   * -95% to local Division Speed, -95% daily org gain, +95% attrition, -95% local supplies.
+Bonus- radiation: -50% to division speed, +15% attrition, -50% entrenchment speed.
+
 ## Cheats
 ### Ideology names
    * Conservative - `conservative`
