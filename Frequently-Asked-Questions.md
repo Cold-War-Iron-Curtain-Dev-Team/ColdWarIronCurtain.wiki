@@ -19,6 +19,9 @@ Some focus trees require the completion of event chains that only appear at cert
 1. At the XXth Party Congress, an event will pop up which allows you to select Beria
    * This requires 500 Political Power
 
+### How do I use the Weapons of Mass Destruction (WMD) system?
+![](https://cdn.discordapp.com/attachments/790043246507720704/810641873521606676/unknown.png)
+
 ## Cheats
 ### Ideology names
    * Conservative - `conservative`
