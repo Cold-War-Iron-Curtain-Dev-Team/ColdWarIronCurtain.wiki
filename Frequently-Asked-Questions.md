@@ -37,9 +37,6 @@ Some focus trees require the completion of event chains that only appear at cert
 1. At the XXth Party Congress, an event will pop up which allows you to select Beria
    * This requires 500 Political Power
 
-### How do I use the Weapons of Mass Destruction (WMD) system?
-![](https://cdn.discordapp.com/attachments/790043246507720704/810641873521606676/unknown.png)
-
 ### What are the effects of different chemical weapons?
 * Mustard gas
    * -0.05 to local reorganization, +1% attrition, and -10% to local division defense.
@@ -61,7 +58,10 @@ Some focus trees require the completion of event chains that only appear at cert
    * -82.5% to local Division Speed, -82.5% daily org gain, +82.5% attrition, -82.5% local supplies.
 * A-234
    * -95% to local Division Speed, -95% daily org gain, +95% attrition, -95% local supplies.
-Bonus- radiation: -50% to division speed, +15% attrition, -50% entrenchment speed.
+   * Bonus- radiation: -50% to division speed, +15% attrition, -50% entrenchment speed.
+
+### How do I use the Weapons of Mass Destruction (WMD) system?
+![](https://cdn.discordapp.com/attachments/790043246507720704/810641873521606676/unknown.png)
 
 ## Cheats
 ### Ideology names
