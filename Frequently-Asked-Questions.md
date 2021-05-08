@@ -12,6 +12,9 @@ Different countries switch focus trees at different times. Some switch by electi
 ### How do I put air cavalry in a division?
 You must research `Utility Helicopters` from the helicopters research tab, and the `Air Cavalry` technology from the infantry research tab.
 
+### What do biological weapons do?
+Nothing. They are work in progress.
+
 ### A focus in my focus tree requires some world event to happen, how do I make it happen?
 Some focus trees require the completion of event chains that only appear at certain dates. You must wait for these events to pop-up and complete them to progress your focus tree.
 
