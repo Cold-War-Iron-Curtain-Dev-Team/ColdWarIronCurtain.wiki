@@ -8,6 +8,7 @@
 
 1. Go to “File”, “Clone...” (or press Ctrl-N).
 
-   * Repository URL: “https://github.com/swf541/ColdWarIronCurtain/”
+   1. Repository URL: “https://github.com/swf541/ColdWarIronCurtain/”
+
 
 
