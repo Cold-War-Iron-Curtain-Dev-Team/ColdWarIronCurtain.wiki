@@ -1,3 +1,10 @@
+## General Issues
+### Why are main menu buttons are cut off, or the date covered up in the game by GDP statistics?
+1. Go to options
+1. Video settings
+1. Reduce `UI scaling` to 0.9
+1. If interface elements are still obstructed/covered, further reduce the `UI scaling`.
+
 ## Gameplay FAQ
 ### When does my focus tree switch over?
 Different countries switch focus trees at different times. Some switch by election, some switch by decade, and the Soviet's switch when a new General Secretary takes power.
