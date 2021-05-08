@@ -19,3 +19,7 @@
    * Democratic Islamism `islamism`
    * Radical Shiaism - `radical_shiaism`
    * Salafism - `Salafism`
+
+### Money Cheat
+`set_var currentMoney [money]`
+E.g. `set_var currentMoney 100`
