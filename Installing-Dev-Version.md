@@ -11,7 +11,16 @@
    1. Repository URL: “https://github.com/swf541/ColdWarIronCurtain/”
    1. Parent folder should be set to your HoI4 mod folder “C:\Users\user_name\Documents\Paradox Interactive\Hearts of Iron IV\mod”, but adjust it to your user.
    1. Name: “CWIC Dev” (careful with capitalizations, must be EXACTLY like this)
+
 1. Press “Clone”
+
+1. You will be prompted for a username and password (or not if you’re already logged into Git on this computer), enter your Gitlab username and password.
+
+1. Wait as Fork downloads the mod. This may take a while depending on your internet speed.
+
+1. When it completes, you will be shown the repository and the list of recent commits. The mod should now be ready to use, and Fork will show you as having the latest version.
+
+
 
 
 
