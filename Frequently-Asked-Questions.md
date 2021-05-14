@@ -11,6 +11,9 @@
 1. Repeat step 1
 
 ## Gameplay FAQ
+### What is the opening/main menu song?
+Bob Dylan - Isis - Live at Boston Music Hall, Boston, MA - November 21, 1975 - Evening
+
 ### When does my focus tree switch over?
 Different countries switch focus trees at different times. Some switch by election, some switch by decade, and the Soviet's switch when a new General Secretary takes power.
 
