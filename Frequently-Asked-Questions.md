@@ -100,3 +100,7 @@ Thank you to @Corab on the Iron Curtain Discord for this guide.
 ### Money Cheat
 `set_var currentMoney [money]`
 E.g. `set_var currentMoney 100`
+
+### Power Projection Points Cheat
+`set_var foriegnPowerProjection <number>`
+E.g. `set_var foriegnPowerProjection 100`
