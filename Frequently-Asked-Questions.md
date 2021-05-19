@@ -50,6 +50,7 @@ Some focus trees require the completion of event chains that only appear at cert
 1. Begin a slow push out of Shanghai and the south of China to a river or mountains
 1. Allow the PLA to attack you, exhaust themselves and then counterattack
 1. Eventually the PLA should be weakened enough that they can be pushed back to Manchura, **this unlocks the ROC mainland tree.**
+Thank you to @Corab on the Iron Curtain Discord for this guide.
 
 ### What are the effects of different chemical weapons?
 * Mustard gas
