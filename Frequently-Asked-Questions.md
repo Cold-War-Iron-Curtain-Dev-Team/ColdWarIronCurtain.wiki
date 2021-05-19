@@ -43,6 +43,14 @@ Some focus trees require the completion of event chains that only appear at cert
 ### How do I use the Weapons of Mass Destruction (WMD) system?
 ![](https://cdn.discordapp.com/attachments/790043246507720704/810641873521606676/unknown.png)
 
+### How do I win the Chinese Civil War as the ROC?
+1. Use all your civilian factories to build forts on Shanghai
+1. Place as many troops as possible on Shanghai and disband all northern troops to gain equipment
+1. Hold Shanghai for 50 days to lose most debuffs (except -10% org and -15% move speed)
+1. Begin a slow push out of Shanghai and the south of China to a river or mountains
+1. Allow the PLA to attack you, exhaust themselves and then counterattack
+1. Eventually the PLA should be weakened enough that they can be pushed back to Manchura, **this unlocks the ROC mainland tree.**
+
 ### What are the effects of different chemical weapons?
 * Mustard gas
    * -0.05 to local reorganization, +1% attrition, and -10% to local division defense.
