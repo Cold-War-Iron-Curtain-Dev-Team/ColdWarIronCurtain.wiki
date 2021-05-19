@@ -17,7 +17,7 @@ Bob Dylan - Isis - Live at Boston Music Hall, Boston, MA - November 21, 1975 - E
 ### When does my focus tree switch over?
 Different countries switch focus trees at different times. Some switch by election, some switch by decade, and the Soviet's switch when a new General Secretary takes power.
 
-### How are `Power Projection Points` calculated?
+### How are Power Projection Points calculated?
 (Total factores/100) + GDP + Puppet GDP
 
 ### How do I put air cavalry in a division?
