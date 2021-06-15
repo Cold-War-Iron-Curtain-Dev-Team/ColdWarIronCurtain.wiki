@@ -16,12 +16,14 @@ Some players (on old PCs mostly) either crash or freeze on ‘Precalculating nav
 1. Verify your drivers for newer versions
 1. Do a clean HoI4 Installation
    1. Fully uninstall HoI4
-   1. Fully uninstall HoI4
-   1. Fully uninstall HoI4
-   1. Fully uninstall HoI4
-   1. Fully uninstall HoI4
-   1. Fully uninstall HoI4
-   1. Fully uninstall HoI4
+   1. Unsubscribe mod on Steam
+   1. Delete folder `C:\Program Files (x86)\Steam\SteamApps\workshop\content\394360`
+   1. Delete folder `Documents\Paradox Interactive\Hearts of Iron IV`
+   1. Delete Folder `C:\Program Files (x86)\Steam\SteamApps\common\Hearts of Iron IV`
+   1. Reinstall HoI4
+   1. Run base HoI4 vanilla without any mods to the main menu, then quit the game
+   1. Subscribe again on Steam
+   1. Add the mod to a Playset
 1. Use the "-OpenGL" launch option on steam (right-click on Hearts of Iron IV on Steam, click on Properties then write -OpenGL in Launch Options
 1. Download the following file and place it in “Documents\Paradox Interactive\Hearts of Iron IV\mod\CWIC Dev\Cold War Iron Curtain\interface”, replacing the file already there https://drive.google.com/file/d/1vffm8MPfKW8bEgsTZdewiKf0d-WjMfdr/view
 This will disable the Main Menu video and might fix some very rare cases of this issue.
