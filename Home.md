@@ -3,7 +3,7 @@ Browse wiki pages on the sidebar.
 
 # Getting started
 
-[Mod installation problems](https://github.com/swf541/ColdWarIronCurtain/wiki/Install-Problems)
+[Mod installation problems](https://github.com/swf541/ColdWarIronCurtain/wiki/Installation-Issues)
 
 [Install development version](https://github.com/swf541/ColdWarIronCurtain/wiki/Installing-Dev-Version)
 
