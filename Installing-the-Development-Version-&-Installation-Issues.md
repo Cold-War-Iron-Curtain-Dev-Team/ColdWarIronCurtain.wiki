@@ -29,23 +29,3 @@
 1. Open the CWIC Dev repository
 
 1. Press the “Pull” button, then “Pull” on the window that opens (or just Ctrl-Pull), and Fork should update the mod within a few seconds
-
-## Installation Issues
-
-1. If the mod doesn’t appear on the Launcher (or says it’s not present), make sure to check your Playset in the Launcher: click Mods > Manage Playset > Add More Mods, and select it.
-
-1. Some players (on old PCs mostly) either crash or freeze on ‘Precalculating naval Distances’. If that happens try these steps 1 by 1 (trying to launch the game after each):
-
-   1. Restart PC
-   1. Go to Windows Update and check if there are any pending updates
-   1. Verify your drivers for newer versions
-   1. Do a clean HoI4 Installation
-   1. Use the "-OpenGL" launch option on steam (right-click on Hearts of Iron IV on Steam, click on Properties then write -OpenGL in Launch Options
-   1. Download the following file and place it in “Documents\Paradox Interactive\Hearts of Iron IV\mod\CWIC Dev\Cold War Iron Curtain\interface”, replacing the file already there https://drive.google.com/file/d/1vffm8MPfKW8bEgsTZdewiKf0d-WjMfdr/view
-This will disable the Main Menu video and might fix some very rare cases of this issue.
-If you do did, then you will have to repeat this step every time you update the mod from got, since that will always replace this file with the git version
-**This is the same as the _optimization submod_.**
-   1. If none of the above work, then I’m afraid you will need a better computer...
-
-1. If you load the mod up to the Main Menu and crash during “loading wire frames”, try lowering the Graphics Settings or doing steps 2.v and 2.vi.
-
