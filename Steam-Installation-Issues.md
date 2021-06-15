@@ -18,7 +18,7 @@ If the mod doesn’t appear on the Launcher (or says it’s not present), make s
    1. Delete folder `C:\Program Files (x86)\Steam\SteamApps\workshop\content\394360`
    1. Delete folder `Documents\Paradox Interactive\Hearts of Iron IV`
    1. Subscribe again on Steam
-   * If needed, repeat step ii and iii
+   1. If needed, repeat step ii and iii
 
 ### Crash on loading/startup
 
