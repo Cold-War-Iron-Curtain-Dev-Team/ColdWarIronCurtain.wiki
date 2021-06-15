@@ -21,6 +21,7 @@ Some players (on old PCs mostly) either crash or freeze on ‘Precalculating nav
    1. Delete folder `Documents\Paradox Interactive\Hearts of Iron IV`
    1. Delete Folder `C:\Program Files (x86)\Steam\SteamApps\common\Hearts of Iron IV`
    1. Reinstall HoI4
+   1. Verify game files in Steam
    1. Run base HoI4 vanilla without any mods to the main menu, then quit the game
    1. Subscribe again on Steam
    1. Add the mod to a Playset
