@@ -5,7 +5,13 @@
 If the mod doesn’t appear on the Launcher (or says it’s not present), make sure to check your Playset in the Launcher: click Mods > Manage Playset > Add More Mods, and select it. If this does not work, try the following steps.
 
 1. Make sure you are subscribed to the correct Cold War Iron Curtain page on the Steam Workshop [Correct Cold War: Iron Curtain page on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1458561226)
-2. Make sure the mod to is in a Playset. If you’re not sure how:
+1. Make sure the mod to is in a Playset.
+   1. Click the small arrows at the right hand side of the Playset box (below the play button)
+   1. Click ‘Add new Playset’
+   1. Add a name to the new Playset
+   1. Click ‘Add Mods’
+   1. Click the checkbox on the right of ‘Cold War Iron Curtain’
+1. 
 
 ### Crash on loading/startup
 
