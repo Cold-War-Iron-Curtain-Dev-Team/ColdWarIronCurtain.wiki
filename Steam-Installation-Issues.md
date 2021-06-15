@@ -46,4 +46,4 @@ If you do did, then you will have to repeat this step every time you update the 
 
 1. If none of the above work, then I’m afraid you will need a better computer...
 
-* If you load the mod up to the Main Menu and crash during “loading wire frames”, try lowering the Graphics Settings or doing steps 2.v and 2.vi.
+* If you load the mod up to the Main Menu and crash during “loading wire frames”, try lowering the Graphics Settings or doing steps 4.v and 4.vi.
