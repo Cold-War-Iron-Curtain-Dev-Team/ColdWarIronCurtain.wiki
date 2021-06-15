@@ -11,7 +11,14 @@ If the mod doesn’t appear on the Launcher (or says it’s not present), make s
    1. Add a name to the new Playset
    1. Click ‘Add Mods’
    1. Click the checkbox on the right of ‘Cold War Iron Curtain’
-1. 
+1. If the mod still does not appear on the mods list after clicking on ‘Add mods’, download this [.mod file](https://drive.google.com/file/d/1GXU8rzfJTgrfh9KqCjr5BmTYaEyrrhfG/) and place it in the `mod` folder at `Documents\Paradox Interactive\Hearts of Iron IV\mod`
+   * This forces the mod to appear on the mod list
+1. If the mod loads the vanilla (no mod) version of HoI4
+   1. Unsubscribe from the mod on Steam
+   1. Delete folder `C:\Program Files (x86)\Steam\SteamApps\workshop\content\394360`
+   1. Delete folder `Documents\Paradox Interactive\Hearts of Iron IV`
+   1. Subscribe again on Steam
+   * If needed, repeat step ii and iii
 
 ### Crash on loading/startup
 
@@ -22,7 +29,7 @@ Some players (on old PCs mostly) either crash or freeze on ‘Precalculating nav
 1. Verify your drivers for newer versions
 1. Do a clean HoI4 Installation
    1. Fully uninstall HoI4
-   1. Unsubscribe mod on Steam
+   1. Unsubscribe from the mod on Steam
    1. Delete folder `C:\Program Files (x86)\Steam\SteamApps\workshop\content\394360`
    1. Delete folder `Documents\Paradox Interactive\Hearts of Iron IV`
    1. Delete Folder `C:\Program Files (x86)\Steam\SteamApps\common\Hearts of Iron IV`
