@@ -1,5 +1,5 @@
 Welcome to the ColdWarIronCurtain wiki!
-Browse wiki pages on the sidebar.
+Browse wiki pages on the sidebar or browse some of the most used pages below.
 
 # Getting started
 
