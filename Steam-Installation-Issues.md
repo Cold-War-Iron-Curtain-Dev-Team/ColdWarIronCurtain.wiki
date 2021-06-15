@@ -46,6 +46,6 @@ Some players (on old PCs mostly) either crash or freeze on ‘Precalculating nav
       1. Replace the file already there
       1. If this fix works, you will have to repeat this process every time you update the mod from an off-Steam source.
 
-1. If none of the above work, then you need a better computer - RAM, GPU and an SSD show the best improvements.
+1. If none of the above work, then you need a better computer - 16gb RAM, GPU (4gb+ VRAM) and an SSD are recommended.
 
 * If you load the mod up to the Main Menu and crash during “loading wire frames”, try lowering the Graphics Settings or doing steps 4.v and 4.vi.
