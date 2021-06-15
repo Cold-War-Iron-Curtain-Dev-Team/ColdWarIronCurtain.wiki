@@ -3,7 +3,9 @@
 
 1. If the mod doesn’t appear on the Launcher (or says it’s not present), make sure to check your Playset in the Launcher: click Mods > Manage Playset > Add More Mods, and select it.
 
-# Some players (on old PCs mostly) either crash or freeze on ‘Precalculating naval Distances’. If that happens try these steps 1 by 1 (trying to launch the game after each):
+### Crash on loading/startup
+
+Some players (on old PCs mostly) either crash or freeze on ‘Precalculating naval Distances’. If that happens try these steps 1 by 1 (trying to launch the game after each):
 
    1. Restart PC
    1. Go to Windows Update and check if there are any pending updates
