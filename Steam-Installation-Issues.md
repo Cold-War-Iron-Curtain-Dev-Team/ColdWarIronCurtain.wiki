@@ -39,12 +39,6 @@ Some players (on old PCs mostly) either crash or freeze on ‘Precalculating nav
    1. Subscribe again on Steam
    1. Add the mod to a Playset
 1. Use the "-OpenGL" launch option on steam (right-click on Hearts of Iron IV on Steam, click on Properties then write -OpenGL in Launch Options
-1. Download the CWIC Otimization Sub-mod (Disables the main menu video, fixing rare issues)
-   1. Steam version - [CWIC Optimization Sub-Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2396946641)
-   1. Non-Steam version - [CIWC Optimisation Sub-Mod](https://drive.google.com/file/d/1vffm8MPfKW8bEgsTZdewiKf0d-WjMfdr/view)
-      1. Place the downloaded file in `Documents\Paradox Interactive\Hearts of Iron IV\mod\CWIC Dev\Cold War Iron Curtain\interface`
-      1. Replace the file already there
-      1. If this fix works, you will have to repeat this process every time you update the mod from an off-Steam source.
 
 1. If none of the above work, then you need a better computer - 16gb RAM, GPU (4GB+ VRAM) and an SSD are recommended.
 
