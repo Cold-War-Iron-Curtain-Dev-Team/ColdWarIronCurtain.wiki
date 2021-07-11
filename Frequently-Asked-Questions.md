@@ -90,7 +90,7 @@ Thank you to @Corab on the Iron Curtain Discord for this guide.
    * Revolutionary Socialism - `trotskyism`
    * Maoism - `maoism`
    * Third Positionism - `Fascism`
-   * Nationalism - `nationalism`
+   * Nationalism - `nationalist`
    * Monarchism - `monarchism`
    * Reactionary - `neutrality`
    * Democratic Islamism `islamism`
