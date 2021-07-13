@@ -11,7 +11,7 @@
 1. Repeat step 1
 
 ### Why is all text replaced by question marks?
-This is caused by running the game in a language that uses a different writing system than the Latin script, e.g. Russian. CWIC only supports English, however there are fan-made translations for the mod available on Steam.
+This is caused by running the game in a language that uses a different writing system than the Latin script, e.g. Russian (Cyrillic). CWIC only supports English, however there are fan-made translations for the mod available on Steam.
 
 ## Gameplay FAQ
 ### What is the opening/main menu song?
