@@ -10,6 +10,9 @@
 1. If this did not work, clear game cache and delete the `mod` folder in `\Documents\Paradox Interactive\Hearts of Iron IV\mod`
 1. Repeat step 1
 
+### Why is all text replaced by question marks?
+This is caused by running the game in a language that uses a different writing system than the Latin script, e.g. Russian. CWIC only supports English, however there are fan-made translations for the mod available on Steam.
+
 ## Gameplay FAQ
 ### What is the opening/main menu song?
 Bob Dylan - Isis - Live at Boston Music Hall, Boston, MA - November 21, 1975 - Evening
