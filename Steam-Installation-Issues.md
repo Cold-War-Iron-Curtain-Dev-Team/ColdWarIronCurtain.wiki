@@ -25,9 +25,9 @@ If the mod doesn’t appear on the Launcher (or says it’s not present), make s
 Some players (on old PCs mostly) either crash or freeze on ‘Precalculating naval Distances’. If that happens, try these steps one by one and try to launch the game with the mod loaded after each step.
 
 1. Restart PC
+1. Clear the game cache in the HoI4 launcher
 1. Go to Windows Update and check if there are any pending updates
 1. Verify your drivers for newer versions
-1. Clear the game cache in the HoI4 launcher
 1. Do a clean HoI4 Installation
    1. Fully uninstall HoI4
    1. Unsubscribe from the mod on Steam
