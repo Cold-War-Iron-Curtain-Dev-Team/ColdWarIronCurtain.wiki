@@ -27,6 +27,7 @@ Some players (on old PCs mostly) either crash or freeze on ‘Precalculating nav
 1. Restart PC
 1. Go to Windows Update and check if there are any pending updates
 1. Verify your drivers for newer versions
+1. Clear the game cache in the HoI4 launcher
 1. Do a clean HoI4 Installation
    1. Fully uninstall HoI4
    1. Unsubscribe from the mod on Steam
