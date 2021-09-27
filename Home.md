@@ -9,7 +9,7 @@ Browse wiki pages on the sidebar or browse some of the most used pages below.
 
 # Getting started
 
-[https://github.com/swf541/ColdWarIronCurtain/wiki/Frequently-Asked-Questions](Frequently Askes Questions (FAQ))
+[Frequently Asked Questions (FAQ)](https://github.com/swf541/ColdWarIronCurtain/wiki/Frequently-Asked-Questions)
 
 [Mod installation problems](https://github.com/swf541/ColdWarIronCurtain/wiki/Steam-Installation-Issues)
 
