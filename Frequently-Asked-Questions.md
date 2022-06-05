@@ -15,10 +15,13 @@ This is caused by running the game in a language that uses a different writing s
 
 ## Gameplay FAQ
 ### What is the opening/main menu song?
-Frankie Goes to Hollywood - Pleasuredome
+0.34 - Neu - Hero
+* [Youtube](https://www.youtube.com/watch?v=H0HsOKN3ly4)
+
+0.3 - Frankie Goes to Hollywood - Pleasuredome
 * [Youtube](https://www.youtube.com/watch?v=WzOGLKTmeuY)
 
-Bob Dylan - Isis - Live at Boston Music Hall, Boston, MA - November 21, 1975 - Evening
+0.2 - Bob Dylan - Isis - Live at Boston Music Hall, Boston, MA - November 21, 1975 - Evening
 * [Youtube](https://www.youtube.com/watch?v=b9WMhNqmWcc)
 
 ### When does my focus tree switch over?
