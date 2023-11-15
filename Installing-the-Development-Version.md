@@ -30,3 +30,10 @@
 1. Open the CWIC Dev repository
 
 1. Press the “Pull” button, then “Pull” on the window that opens (or just Ctrl-Pull), and Fork should update the mod within a few seconds
+
+## Changing the Branch
+1. In Fork on the left side panel under **Remotes** double click the branch you would like to change to
+
+1. It will open a box titled **Track Remote Branch**
+
+1. Click on **Track** and it will change the local branch to that one
