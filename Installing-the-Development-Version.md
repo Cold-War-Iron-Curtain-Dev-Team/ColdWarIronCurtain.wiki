@@ -32,6 +32,9 @@
 1. Press the “Pull” button, then “Pull” on the window that opens (or just Ctrl-Pull), and Fork should update the mod within a few seconds
 
 ## Changing the Branch
+
+1. Make sure you pull the newest commit before you continue onto the following steps
+
 1. In Fork on the left side panel under **Remotes** double click the branch you would like to change to
 
 1. It will open a box titled **Track Remote Branch**
