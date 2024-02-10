@@ -1,3 +1,10 @@
+## Notice
+* The Development Version is basically an alpha, it is not 100% stable
+* Things will be broken in it, if you want a more playable experience use the [Steam Version](https://steamcommunity.com/sharedfiles/filedetails/?id=1458561226) of the mod
+* This version is not for everybody. Although this guide is simplified as much as possible it still requires you to do more technical stuff to set it up
+
+***
+
 ## Setting up the Development Version
 
 1. Open the HoI4 mod folder which can be found in Windows 10 at “C:\Users\user_name\Documents\Paradox Interactive\Hearts of Iron IV\mod” and in Windows 11 at "C:\Users\user_name\OneDrive\Documents\Paradox Interactive\Hearts of Iron IV\mod". For both adjust for it to your user and create the “mod” folder if it doesn’t exist.
@@ -39,4 +46,4 @@
 
 1. It will open a box titled **Track Remote Branch**
 
-1. Click on **Track** and it will change the local branch to that one
+1. Click on **Track** and it will change the local branch to that one* 
