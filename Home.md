@@ -13,4 +13,4 @@ Browse wiki pages on the sidebar or browse some of the most used pages below.
 
 [Mod installation problems](https://github.com/swf541/ColdWarIronCurtain/wiki/Steam-Installation-Issues)
 
-[Install development version](https://github.com/swf541/ColdWarIronCurtain/wiki/Installing-Dev-Version)
+[Install development version](https://github.com/swf541/ColdWarIronCurtain/wiki/Installing-the-Development-Version)
