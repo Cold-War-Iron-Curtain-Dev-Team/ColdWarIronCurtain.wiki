@@ -24,6 +24,8 @@ If the mod doesn’t appear on the Launcher (or says it’s not present), make s
 
 Some players (on old PCs mostly) either crash or freeze on ‘Precalculating naval Distances’. If that happens, try these steps one by one and try to launch the game with the mod loaded after each step.
 
+1. Confirm that you have no mods enabled that will conflict with CWIC
+1. Make sure you are on the correct HOI4 Version for the mod
 1. Restart PC
 1. Clear the game cache in the HoI4 launcher
 1. Go to Windows Update and check if there are any pending updates
