@@ -1,4 +1,5 @@
 ## Notice
+* You need to have at least 20 GB of free storage space
 * The Development Version is basically an alpha, it is not 100% stable
 * Things will be broken in it, if you want a more playable experience use the [Steam Version](https://steamcommunity.com/sharedfiles/filedetails/?id=1458561226) of the mod
 * **This version is not for everybody**. Although this guide is simplified as much as possible it still requires you to do more technical stuff to set it up
