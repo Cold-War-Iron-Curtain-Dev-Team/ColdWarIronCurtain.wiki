@@ -21,7 +21,7 @@
 
    1. Repository URL: https://github.com/swf541/ColdWarIronCurtain/
    1. Parent folder should be set to your HoI4 mod folder. For Windows 10 that should be `C:\Users\user_name\Documents\Paradox Interactive\Hearts of Iron IV\mod`. For Windows 11 that should be `C:\Users\user_name\OneDrive\Documents\Paradox Interactive\Hearts of Iron IV\mod`. For both adjust it to your user.
-   1. Name: “CWIC Dev” (careful with capitalizations, must be EXACTLY like this)
+   1. Name: `CWIC Dev` (careful with capitalizations, must be EXACTLY like this)
 
 1. Press “Clone”
 
