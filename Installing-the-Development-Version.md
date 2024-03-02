@@ -47,4 +47,4 @@
 
 1. It will open a box titled **Track Remote Branch**
 
-1. Click on **Track** and it will change the local branch to that one* 
+1. Click on **Track** and it will change the local branch to that one
