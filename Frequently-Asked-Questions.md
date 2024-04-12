@@ -28,9 +28,9 @@ This is caused by running the game in a language that uses a different writing s
 Different countries switch focus trees at different times. Some switch by election, some switch by decade, and the Soviet's switch when a new General Secretary takes power.
 
 ### How do you create nukes?
-You need to have all of the following. Once you do nukes will slowly be created over time (dependent on how many nuclear manufacturing plants you have)
-1. Have Atomic Weapons Theory unlocked as a tech
-1. Have at least one nuclear manufacturing plant (this is different from nuclear reactors)
+You need to have all of the following. Once you do nukes will slowly be created over time (dependent on how many Nuclear Weapons Manufacturing Plants you have)
+1. Have Fission Weapons unlocked as a tech
+1. Have at least one Nuclear Weapons Manufacturing Plant (this is different from Powerplant - Nuclear)
 1. Change the Unarmed Nuclear Stockpile policy to Armed Nuclear State (Some nations can change it through their focus tree if historically they had a nuclear weapons program while others that didn't have to have over 90% world tension)
 
 ### How are Power Projection Points calculated?
