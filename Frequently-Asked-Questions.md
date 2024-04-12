@@ -27,8 +27,14 @@ This is caused by running the game in a language that uses a different writing s
 ### When does my focus tree switch over?
 Different countries switch focus trees at different times. Some switch by election, some switch by decade, and the Soviet's switch when a new General Secretary takes power.
 
+### How do you create nukes?
+You need to have all of the following. Once you do nukes will slowly be created over time (dependent on how many nuclear manufacturing plants you have)
+1. Have Atomic Weapons Theory unlocked as a tech
+1. Have at least one nuclear manufacturing plant (this is different from nuclear reactors)
+1. Change the Unarmed Nuclear Stockpile policy to Armed Nuclear State (Some nations can change it through their focus tree if historically they had a nuclear weapons program while others that didn't have to have over 90% world tension)
+
 ### How are Power Projection Points calculated?
-(Total factores/100) + GDP + Puppet GDP
+(Total factories/100) + GDP + Puppet GDP
 
 ### How do I put air cavalry in a division?
 You must research `Utility Helicopters` from the helicopters research tab, and the `Air Cavalry` technology from the infantry research tab.
