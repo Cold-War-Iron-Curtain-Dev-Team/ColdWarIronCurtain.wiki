@@ -57,7 +57,7 @@ Some focus trees require the completion of event chains that only appear at cert
    * This requires 500 Political Power
 
 ### How do I use the Weapons of Mass Destruction (WMD) system?
-![](https://cdn.discordapp.com/attachments/790043246507720704/810641873521606676/unknown.png)
+![](https://media.discordapp.net/attachments/518587204570710016/1228699127311761509/unknown.png?ex=67cf927c&is=67ce40fc&hm=4e9876f52767d4ed9447aaeeb96b6e94649d4146c9ea8ff9d4a07c349ec16cc9&=&format=webp&quality=lossless&width=979&height=1050)
 
 ### How do I win the Chinese Civil War as the ROC?
 1. Use all your civilian factories to build forts on Shanghai
