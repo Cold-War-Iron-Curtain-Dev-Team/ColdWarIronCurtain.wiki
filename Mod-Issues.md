@@ -5,7 +5,7 @@
 1. Confirm you are on the correct HOI4 for the mod.
 1. Confirm you have no conflicting mods.
 1. If you're using the development version, note that it's an alpha, meaning it may occasionally be in a broken state.
-1. If it is still crashing check the Discord for help
+1. If it is still crashing check the Discord for help.
 
 ### My game says it is out of date
 1. HOI4 features both major and minor updates. Major updates are represented by the second set of numbers in the version (e.g., 16 in 1.16.0). These updates typically break the mod, so you'll need to wait for the mod to be updated before you can play on that version. In the meantime, you can roll back to an older version of HOI4 to continue playing the mod.
