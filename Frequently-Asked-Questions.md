@@ -1,18 +1,3 @@
-## General Issues
-### Why are main menu buttons are cut off, or the date covered up in the game by GDP statistics?
-1. Go to options
-1. Video settings
-1. Reduce `UI scaling` to 0.9
-1. If interface elements are still obstructed/covered, further reduce the `UI scaling`.
-
-### I heard an update released, but why is my steam copy of the mod not updating?
-1. Unsubscribe and resubscribe to the mod
-1. If this did not work, clear game cache and delete the `mod` folder in `\Documents\Paradox Interactive\Hearts of Iron IV\mod`
-1. Repeat step 1
-
-### Why is all text replaced by question marks?
-This is caused by running the game in a language that uses a different writing system than the Latin script, e.g. Russian (Cyrillic). CWIC only supports English, however there are fan-made translations for the mod available on Steam (No longer being updated).
-
 ## Gameplay FAQ
 ### What is the opening/main menu song?
 0.34 - Neu - Hero
