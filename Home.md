@@ -13,6 +13,6 @@ Browse wiki pages on the sidebar or browse some of the most used pages below.
 
 [Playable Trees](https://github.com/swf541/ColdWarIronCurtain/wiki/Playable-Trees)
 
-[Mod Installation Problems](https://github.com/swf541/ColdWarIronCurtain/wiki/Steam-Installation-Issues)
+[Mod Issues](https://github.com/swf541/ColdWarIronCurtain/wiki/Mod-Issues)
 
 [Install Development Version](https://github.com/swf541/ColdWarIronCurtain/wiki/Installing-the-Development-Version)
