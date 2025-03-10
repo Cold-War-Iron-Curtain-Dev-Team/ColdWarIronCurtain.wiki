@@ -2,7 +2,7 @@
 ## Mod Issues
 
 ### Crashing when game launched
-1. Confirm you are on the correct HOI4 for the mod.
+1. Confirm you are on the correct HOI4 version for the mod.
 1. Confirm you have no conflicting mods.
 1. If you're using the development version, note that it's an alpha, meaning it may occasionally be in a broken state.
 1. If it is still crashing check the Discord for help.
