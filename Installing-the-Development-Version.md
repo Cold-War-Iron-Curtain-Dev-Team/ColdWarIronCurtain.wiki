@@ -1,7 +1,8 @@
 ## Notice
-* You need to have at least 20 GB of free storage space
+* We recommend at least 20 GB of free storage space
 * The Development Version is basically an alpha, it is not 100% stable
 * Things will be broken in it, if you want a more playable experience use the [Steam Version](https://steamcommunity.com/sharedfiles/filedetails/?id=1458561226) of the mod
+* We use different git branches for different content, ask on our Discord if your not sure which one to use
 * **This version is not for everybody**. Although this guide is simplified as much as possible it still requires you to do more technical stuff to set it up
 
 ***
@@ -11,7 +12,7 @@
 1. Open the HoI4 mod folder which can be found in Windows 10 at “C:\Users\user_name\Documents\Paradox Interactive\Hearts of Iron IV\mod” and in Windows 11 at `C:\Users\user_name\OneDrive\Documents\Paradox Interactive\Hearts of Iron IV\mod`. For both adjust for it to your user and create the “mod” folder if it doesn’t exist.
 
 1. Download the Dev version “Cold_War_Iron_Curtain.mod” file from the following link and place it in the `Documents\Paradox Interactive\Hearts of Iron IV\mod` folder. https://drive.google.com/file/d/16ZHeTmkWM6pFnjuvkHPnM2Q6H3iJFPG1/view?usp=sharing. You might have to rename it to a .mod file if it downloads as a .mpeg
-    1. Open the .mod folder in notepad or other .txt editor and change the path line to your mod path, example `path="C:/Users/user/OneDrive/Documents/Paradox Interactive/Hearts of Iron IV/mod/CWIC Dev/Cold War Iron Curtain"`
+    1. Open the .mod folder in notepad or other .txt editor and change the path line to your mod path, example `path="C:/Users/user/OneDrive/Documents/Paradox Interactive/Hearts of Iron IV/mod/CWIC Dev/Cold War Iron Curtain"` **This has to be forward slash /**
 
 1. Download and install Fork from https://git-fork.com/ (this is free, only bugs you occasionally, and is much better than GitHub)
 
