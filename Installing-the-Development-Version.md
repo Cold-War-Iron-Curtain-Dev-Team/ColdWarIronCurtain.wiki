@@ -32,6 +32,8 @@
 
 1. When it completes, you will be shown the repository and the list of recent commits. The mod should now be ready to use, and Fork will show you as having the latest version.
 
+1. The current development build is stored on the "development-branch" scroll down to learn how to switch branches.
+
 ## Updating the Development Version
 
 1. Open Fork
