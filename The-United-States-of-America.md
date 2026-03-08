@@ -1,6 +1,7 @@
-# General Information
+# GENERAL INFORMATION
 | Information | 1950s | 1980s |
 | ------------- | :---: | :---: |
+| **FLAG**  |  | N/A |
 | **LEADER**  | Harry S. Truman | N/A |
 | **COUNTRY TAG**  | USA  | USA |
 | **POPULATION** | Washington D.C. | Washington D.C.  |
@@ -10,9 +11,13 @@
 | **FACTION**  | North Atlantic Treaty Organization | North Atlantic Treaty Organization  |
 | **ECONOMY** TYPE  | Fordist Capitalist  | Fordist Capitalist  |
 | **GDP**  | N/A  | N/A  |
-| **DEBT**  | N/A  | N/A  |
+| **DEBT**  | N/A | N/A  |
 
-# Description
+| MAP |
+| :---: |
+| <img src = https://i.imgur.com/HtdCckH.png /> |
+
+# BACKGROUND
 The United States of America enters 1949 as a nation transformed—victorious in a global war, challenged by the responsibilities of unprecedented power, and driven by a mission to shape a new world order in the wake of destruction. The fires of the Second World War forged the United States into the arsenal, the granary, and the guiding hand of the free world. Now, as the Cold War dawns, America stands at a crossroads where ideology, technology, and global leadership converge.
 <details>
 <summary>Show Full Description</summary>
@@ -39,4 +44,27 @@ As of May 1949, the United States stands as the central pillar of the emerging l
 The United States of 1949 is a nation brimming with confidence and anxiety, unity and division, idealism and fear. Whether it will remain the guardian of the free world or succumb to the pressures of global leadership depends on its resolve, its values, and its willingness to confront the responsibilities of its unprecedented power.
 </details>
 
-# Path Guide
+# Starting Situation
+### National Spirits Name 1
+- Consumer goods +5
+
+
+
+# PATH GUIDE
+
+### Harry S. Truman
+| 1950s |
+| :---: |
+| <img src = https://i.imgur.com/HtdCckH.png /> |
+
+| Information |  |
+| ------------- | :---: |
+| **NATIONALITY**  | American |
+| **ETHNICITY**  | German |
+| **DATE OF BIRTH**  | N/A |
+| **ROLE** | President |
+| **TITLE**  | N/A |
+| **IDEOLOGY**  | N/A |
+| **POLITICAL PARTY**  | Democratic Party  |
+| **AVAILABLE YEAR**  | 1949 -  |
+| **TRAITS**  | 1949 -  |
