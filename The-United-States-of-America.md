@@ -1,4 +1,4 @@
-# The United States of America
+# General Information
 | Information | 1950s | 1980s |
 | ------------- | :---: | :---: |
 | **LEADER**  | Harry S. Truman | N/A |
