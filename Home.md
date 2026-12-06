@@ -16,3 +16,7 @@ Browse wiki pages on the sidebar or browse some of the most used pages below.
 [Mod Issues](https://github.com/swf541/ColdWarIronCurtain/wiki/Mod-Issues)
 
 [Install Development Version](https://github.com/swf541/ColdWarIronCurtain/wiki/Installing-the-Development-Version)
+
+# Modding
+
+[Modding reference](https://github.com/Cold-War-Iron-Curtain-Dev-Team/ColdWarIronCurtain/wiki/Modding)
