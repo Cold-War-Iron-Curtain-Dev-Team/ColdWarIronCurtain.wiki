@@ -27,7 +27,7 @@
     1. Folder name: `CWIC Dev` (careful with capitalization, it must be EXACTLY like this so it matches the path in the .mod file)
 
     > **Command line:** open a terminal in your mod folder and run
-    > `git clone https://github.com/swf541/ColdWarIronCurtain.git "CWIC Dev"`
+    > `git clone https://github.com/Cold-War-Iron-Curtain-Dev-Team/ColdWarIronCurtain.git "CWIC Dev"`
 
     > **GitHub Desktop:** it puts the repository in a folder named after the repo by default. Make sure the final “Local path” ends in `\mod\CWIC Dev`.
 
